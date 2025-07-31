@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "greek-mythology",
+	"name": "greek-mythology-test",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-07-19",
 	"assets": {
