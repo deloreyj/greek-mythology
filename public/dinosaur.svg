@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <style>
+    .dino { fill: #76c043; stroke: #2c3e50; stroke-width: 2; }
+  </style>
+  <!-- body -->
+  <ellipse cx="80" cy="70" rx="50" ry="30" class="dino"/>
+  <!-- neck -->
+  <rect x="110" y="40" width="12" height="35" class="dino"/>
+  <!-- head -->
+  <circle cx="128" cy="40" r="18" class="dino"/>
+  <!-- tail -->
+  <path d="M30 70 Q10 60 5 45 L10 70 Z" class="dino"/>
+  <!-- legs -->
+  <rect x="60" y="95" width="12" height="25" class="dino"/>
+  <rect x="90" y="95" width="12" height="25" class="dino"/>
+</svg>
